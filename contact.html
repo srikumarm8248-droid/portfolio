@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta id="meta-theme-color" name="theme-color" content="#060e1c" />
+    <title>Contact — Sri Kumar M</title>
+    <meta
+      name="description"
+      content="Contact Sri Kumar M for freelance web design, AI development, prompt engineering, video editing, and Canva work."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("skm-theme");
+          var theme =
+            saved === "light" || saved === "dark"
+              ? saved
+              : window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches
+                ? "light"
+                : "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+          var meta = document.getElementById("meta-theme-color");
+          if (meta) meta.setAttribute("content", theme === "light" ? "#f7f8fc" : "#060e1c");
+        } catch (e) {}
+      })();
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="Sri Kumar M home">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Sri Kumar <span class="brand-accent">M</span></span>
+        </a>
+
+        <div class="header-actions">
+          <button
+            id="theme-toggle"
+            class="header-btn theme-btn"
+            type="button"
+            aria-pressed="false"
+            aria-label="Switch to light theme"
+          >
+            <svg class="line-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+            </svg>
+            <svg class="line-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"></path>
+            </svg>
+            <span id="theme-label" class="theme-label">Light</span>
+          </button>
+
+          <button
+            id="menu-toggle"
+            class="header-btn menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Toggle navigation menu"
+          >
+            <svg class="line-icon icon-menu" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+            <svg class="line-icon icon-close" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 6l12 12M18 6 6 18"></path>
+            </svg>
+            <span>Menu</span>
+          </button>
+        </div>
+
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="hero-orb hero-orb--amber"></span>
+        </div>
+        <div class="container">
+          <div class="hero-inner" data-reveal>
+            <p class="eyebrow">Contact</p>
+            <h1>Let&rsquo;s build something practical.</h1>
+            <p class="lead">
+              Reach out directly via WhatsApp, Call, Email, or GitHub &mdash; or send your details
+              straight into WhatsApp using the form.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-plain">
+        <div class="container split-grid">
+          <div data-reveal>
+            <h2 style="font-size: clamp(1.45rem, 4.5vw, 1.9rem); margin-bottom: 8px;">
+              Direct links
+            </h2>
+            <p class="section-intro">Available for remote and freelance projects from Hosur.</p>
+
+            <div class="quick-links">
+              <a
+                class="quick-btn"
+                id="link-whatsapp"
+                href="https://wa.me/91XXXXXXXXXX?text=Hi%20Sri%20Kumar%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20l1-5.2A8.5 8.5 0 1 1 21 11.5Z"></path>
+                </svg>
+                <span class="quick-btn-text">
+                  <span>WhatsApp</span>
+                  <small>+91 XXXXXXXXXX</small>
+                </span>
+              </a>
+
+              <a class="quick-btn" id="link-call" href="tel:+91XXXXXXXXXX">
+                <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2A19.8 19.8 0 0 1 3.09 5.18 2 2 0 0 1 5.08 3h3a2 2 0 0 1 2 1.72c.12.9.34 1.77.66 2.6a2 2 0 0 1-.45 2.11L9 10.7a16 16 0 0 0 4.3 4.3l1.27-1.29a2 2 0 0 1 2.11-.45c.83.32 1.7.54 2.6.66A2 2 0 0 1 22 16.92Z"></path>
+                </svg>
+                <span class="quick-btn-text">
+                  <span>Call</span>
+                  <small>+91 XXXXXXXXXX</small>
+                </span>
+              </a>
+
+              <a class="quick-btn" id="link-email" href="mailto:srikumarm161@gmail.com">
+                <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+                  <path d="m3 7 9 6 9-6"></path>
+                </svg>
+                <span class="quick-btn-text">
+                  <span>Email</span>
+                  <small>srikumarm161@gmail.com</small>
+                </span>
+              </a>
+
+              <a
+                class="quick-btn"
+                id="link-github"
+                href="https://github.com/srikumar-jojo-dev"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="line-icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-6 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                </svg>
+                <span class="quick-btn-text">
+                  <span>GitHub</span>
+                  <small>github.com/srikumar-jojo-dev</small>
+                </span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-panel" data-reveal style="--reveal-delay: 80ms">
+            <h2 style="font-size: 1.25rem; margin-bottom: 6px;">Send via WhatsApp</h2>
+            <p class="form-hint" style="margin-bottom: 16px;">
+              Submitting validates your details and opens WhatsApp with your message pre-filled.
+            </p>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-field">
+                <label class="field-label" for="contact-name">
+                  Name <span class="req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="contact-name"
+                  name="name"
+                  class="input"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Your name"
+                  aria-describedby="error-name"
+                  required
+                />
+                <p id="error-name" class="field-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label class="field-label" for="contact-email">
+                  Email <span class="req" aria-hidden="true">*</span>
+                </label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  class="input"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  aria-describedby="error-email"
+                  required
+                />
+                <p id="error-email" class="field-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label class="field-label" for="contact-service">
+                  Service <span class="req" aria-hidden="true">*</span>
+                </label>
+                <select
+                  id="contact-service"
+                  name="service"
+                  class="input"
+                  aria-describedby="error-service"
+                  required
+                >
+                  <option value="">Choose a service</option>
+                  <option value="Web design">Web design</option>
+                  <option value="AI development">AI development</option>
+                  <option value="Prompt engineering">Prompt engineering</option>
+                  <option value="Video editing">Video editing</option>
+                  <option value="Canva">Canva</option>
+                </select>
+                <p id="error-service" class="field-error" role="alert" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label class="field-label" for="contact-message">
+                  Message <span class="req" aria-hidden="true">*</span>
+                </label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="input textarea"
+                  rows="4"
+                  placeholder="Tell me about your project, goals, and timeline."
+                  aria-describedby="error-message"
+                  required
+                ></textarea>
+                <p id="error-message" class="field-error" role="alert" hidden></p>
+              </div>
+
+              <div class="cta-row">
+                <button class="btn btn-whatsapp" type="submit">Send via WhatsApp</button>
+                <button id="clear-form-btn" class="btn btn-secondary" type="button">Clear</button>
+              </div>
+            </form>
+
+            <div id="form-result" class="form-result" role="status" aria-live="polite" hidden>
+              <h3>WhatsApp message ready</h3>
+              <p>If WhatsApp did not open automatically, tap the link below:</p>
+              <a
+                id="wa-fallback-link"
+                class="btn btn-whatsapp"
+                href="https://wa.me/91XXXXXXXXXX"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <a class="footer-brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span>Sri Kumar <span class="brand-accent">M</span></span>
+          </a>
+          <p class="footer-meta">JOJO Digital &middot; Hosur, Tamil Nadu &middot; &copy; <span id="year">2026</span></p>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="mailto:srikumarm161@gmail.com">Email</a>
+          <a href="https://github.com/srikumar-jojo-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
