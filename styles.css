@@ -49,8 +49,6 @@
   --inset-hi: inset 0 1px 0 rgba(255, 255, 255, 0.045);
   --shadow: 0 24px 48px -24px rgba(0, 0, 0, 0.72);
   --error: #fb7185;
-  --success: #34d399;
-  --success-soft: rgba(52, 211, 153, 0.09);
   --wa-bg: #25d366;
   --wa-ink: #052e16;
 }
@@ -79,8 +77,6 @@
   --inset-hi: inset 0 1px 0 rgba(255, 255, 255, 0.85);
   --shadow: 0 20px 40px -24px rgba(10, 22, 43, 0.18);
   --error: #be123c;
-  --success: #047857;
-  --success-soft: rgba(4, 120, 87, 0.07);
   --wa-bg: #16a34a;
   --wa-ink: #ffffff;
 }
@@ -875,26 +871,6 @@ select.input {
   margin: 0;
   font-size: 0.84rem;
   color: var(--subtle);
-}
-
-.form-result {
-  margin-top: var(--s-3);
-  padding: var(--s-3);
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--success);
-  background: var(--success-soft);
-}
-
-.form-result h3 {
-  font-size: 1rem;
-  color: var(--success);
-  margin-bottom: var(--s-1);
-}
-
-.form-result p {
-  margin: 0 0 var(--s-2);
-  font-size: 0.9rem;
-  color: var(--text);
 }
 
 /* Note banner */

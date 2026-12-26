@@ -141,8 +141,6 @@ if (contactForm) {
   const emailInput = document.querySelector("#contact-email");
   const serviceSelect = document.querySelector("#contact-service");
   const messageInput = document.querySelector("#contact-message");
-  const formResult = document.querySelector("#form-result");
-  const waFallbackLink = document.querySelector("#wa-fallback-link");
   const clearBtn = document.querySelector("#clear-form-btn");
 
   const errorEls = {
@@ -234,7 +232,6 @@ if (contactForm) {
     }
 
     if (firstInvalid) {
-      if (formResult) formResult.hidden = true;
       firstInvalid.closest(".form-field")?.scrollIntoView({
         behavior: reducedMotionQuery.matches ? "auto" : "smooth",
         block: "center",
@@ -250,18 +247,7 @@ if (contactForm) {
       `${message}`;
     const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
-    if (waFallbackLink) {
-      waFallbackLink.setAttribute("href", waUrl);
-    }
-    if (formResult) {
-      formResult.hidden = false;
-      formResult.scrollIntoView({
-        behavior: reducedMotionQuery.matches ? "auto" : "smooth",
-        block: "nearest",
-      });
-    }
-
-    window.open(waUrl, "_blank", "noopener,noreferrer");
+    window.location.href = waUrl;
   });
 
   clearBtn?.addEventListener("click", () => {
@@ -270,6 +256,5 @@ if (contactForm) {
     clearError(emailInput, errorEls.email);
     clearError(serviceSelect, errorEls.service);
     clearError(messageInput, errorEls.message);
-    if (formResult) formResult.hidden = true;
   });
 }
