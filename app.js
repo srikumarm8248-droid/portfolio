@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+const WHATSAPP_NUMBER = "918248128329";
 const root = document.documentElement;
 const siteHeader = document.querySelector("#site-header");
 const themeToggle = document.querySelector("#theme-toggle");
